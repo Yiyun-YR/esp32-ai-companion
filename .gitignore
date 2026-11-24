@@ -1,0 +1,26 @@
+# ESP-IDF and local editor settings
+/build/
+/sdkconfig
+/sdkconfig.old
+/.vscode/
+/.espressif/
+/managed_components/
+
+# Local settings and generated Python files
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Recordings and generated responses
+/backend/tmp/
+*.wav
+*.mp3
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
